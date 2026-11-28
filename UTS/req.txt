@@ -1,0 +1,8 @@
+# Pustaka untuk membuat jendela, membaca input, dan menggambar antarmuka.
+pygame>=2.6.1,<3
+# OpenCV contrib menyediakan VideoCapture dan dukungan kamera yang dipakai proyek.
+opencv-contrib-python>=4.8.0
+# MediaPipe Tasks menyediakan model Hand Landmarker untuk mengenali tangan.
+mediapipe>=0.10.35,<0.11
+# NumPy dipakai untuk menyimpan dan menghitung posisi/kecepatan ribuan partikel.
+numpy>=2.1,<3
